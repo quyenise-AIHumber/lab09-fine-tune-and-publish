@@ -1,0 +1,41 @@
+text,label
+it double charged me,billing
+can I get refunded for cancelling trip?,billing
+why invoices not send to me until now? Already 7 days,billing
+can I pay with credit card?,billing
+when I can receive my refund?,billing
+the invoice charged wrong amount for my trip,billing
+what if I pay late?,billing
+"the invoice got my wrong address, when you can fix it",billing
+the discount applied wrongly,billing
+"I got the voucher and declare, why not apply for latest payment",billing
+Got the noise when riding,bike_fault
+"The lighting not working, I felt dangerous when riding at night",bike_fault
+the bike frame looks very old,bike_fault
+the pedal worked not well,bike_fault
+the seat seems to fall down,bike_fault
+the battery on e-bike running out quickly,bike_fault
+the battery on e-bike dead,bike_fault
+the chain not filled with oil and make noise,bike_fault
+the frame seems to be weak,bike_fault
+the seat height can't adjust,bike_fault
+the docking is not convenient,station
+the docking in my are doen't look good,station
+the docking near the harbor view quite nice,station
+kiosks was too crowded,station
+the kisok near my house well decorated,station
+sometime I can't hire a bike at peak hour,station
+what can do to increase bike to be hiring?,station
+"there are bikes, but half wer broken at station",station
+we do need newer bikes there,station
+I like those new bike in the new station,station
+I can't login my account,account
+the interface for login looks bad,account
+I can't login after wrong input password 2 times,account
+my profile picture not scale right,account
+the profile interface is nice,account
+I got membership but don't see any benefit,account
+I have membership 5 years,account
+the account verification took so long,account
+the account verification took just short time,account
+login is quite fast,account
