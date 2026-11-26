@@ -1,0 +1,3 @@
+method,train_size,seed,validation_accuracy
+most_frequent,100,42,0.2875
+tfidf_logreg,100,42,0.8375
