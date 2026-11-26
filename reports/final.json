@@ -1,0 +1,41 @@
+{
+  "selection_basis": "highest mean validation accuracy at 400 examples over seeds 42,43,44; macro F1 tie-break",
+  "selected_method": "full",
+  "best_baseline": "tfidf_logreg",
+  "best_finetuned_method": "full",
+  "final_training_seed": 42,
+  "final_training_examples": 400,
+  "finetuned_best_epoch": 2,
+  "methods": {
+    "most_frequent": {
+      "test": {
+        "accuracy": 0.2916666666666667,
+        "macro_f1": 0.11290322580645161
+      },
+      "own_40": {
+        "accuracy": 0.25,
+        "macro_f1": 0.1
+      }
+    },
+    "tfidf_logreg": {
+      "test": {
+        "accuracy": 0.8458333333333333,
+        "macro_f1": 0.8428293393425036
+      },
+      "own_40": {
+        "accuracy": 0.75,
+        "macro_f1": 0.7525680142384947
+      }
+    },
+    "full": {
+      "test": {
+        "accuracy": 0.8958333333333334,
+        "macro_f1": 0.8962121212121212
+      },
+      "own_40": {
+        "accuracy": 0.825,
+        "macro_f1": 0.8240079365079365
+      }
+    }
+  }
+}

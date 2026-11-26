@@ -1,0 +1,41 @@
+text,actual,predicted
+it double charged me,billing,account
+can I get refunded for cancelling trip?,billing,billing
+why invoices not send to me until now? Already 7 days,billing,billing
+can I pay with credit card?,billing,billing
+when I can receive my refund?,billing,billing
+the invoice charged wrong amount for my trip,billing,billing
+what if I pay late?,billing,billing
+"the invoice got my wrong address, when you can fix it",billing,account
+the discount applied wrongly,billing,billing
+"I got the voucher and declare, why not apply for latest payment",billing,billing
+Got the noise when riding,bike_fault,bike_fault
+"The lighting not working, I felt dangerous when riding at night",bike_fault,bike_fault
+the bike frame looks very old,bike_fault,bike_fault
+the pedal worked not well,bike_fault,bike_fault
+the seat seems to fall down,bike_fault,bike_fault
+the battery on e-bike running out quickly,bike_fault,bike_fault
+the battery on e-bike dead,bike_fault,account
+the chain not filled with oil and make noise,bike_fault,bike_fault
+the frame seems to be weak,bike_fault,bike_fault
+the seat height can't adjust,bike_fault,bike_fault
+the docking is not convenient,station,bike_fault
+the docking in my are doen't look good,station,account
+the docking near the harbor view quite nice,station,station
+kiosks was too crowded,station,station
+the kisok near my house well decorated,station,station
+sometime I can't hire a bike at peak hour,station,station
+what can do to increase bike to be hiring?,station,account
+"there are bikes, but half wer broken at station",station,station
+we do need newer bikes there,station,bike_fault
+I like those new bike in the new station,station,station
+I can't login my account,account,account
+the interface for login looks bad,account,account
+I can't login after wrong input password 2 times,account,account
+my profile picture not scale right,account,account
+the profile interface is nice,account,account
+I got membership but don't see any benefit,account,account
+I have membership 5 years,account,account
+the account verification took so long,account,account
+the account verification took just short time,account,account
+login is quite fast,account,account
